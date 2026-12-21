@@ -2,8 +2,8 @@ ABDURRAHMAN ABDULKABIR — PORTFOLIO
 
 Preview: open index.html in a browser.
 
-Files: index.html, the five .webp images (headshot, cleango, sentrynet,
-tcube, pipersoft) and Abdurrahman_Abdulkabir_CV.pdf. Keep them in the same
+Files: index.html, the six .webp images (headshot, cleango, sentrynet,
+tcube, pipersoft, tdem) and Abdurrahman_Abdulkabir_CV.pdf. Keep them in the same
 folder; the page loads them by filename.
 
 Publish: upload the whole folder to GitHub Pages, Netlify or Vercel, then
