@@ -49,6 +49,7 @@
     .project .body h3{margin:0}.project .body p{margin:0}
     .status{color:var(--accent);font-weight:700;font-size:.85rem}
     .project .btn{align-self:flex-start;margin-top:12px}
+    .project .buttons{margin-top:0}
     a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     @media(max-width:780px){.projects{grid-template-columns:1fr}}
     footer{padding:40px 0;color:var(--muted);text-align:center}
@@ -68,6 +69,7 @@
     <p class="lead">I'm Abdurrahman Abdulkabir, a Cybersecurity student and software developer with hands-on experience building web applications, dashboards, responsive interfaces, and multi-role platforms.</p>
     <div class="buttons">
       <a class="btn primary" href="#projects">View my work</a>
+      <a class="btn" href="Abdurrahman_Abdulkabir_CV.pdf" download>Download CV</a>
       <a class="btn" href="mailto:abdurrahmanabdulkabir06@gmail.com">Contact me</a>
       <a class="btn" href="https://github.com/Rabdool" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
@@ -104,28 +106,34 @@
     <article class="card project wide">
       <img src="cleango.webp" alt="CleanGo home page with the headline 'Fixing last-mile waste collection in Kano State communities' and four coloured waste bins" width="1344" height="621">
       <div class="body">
-        <span class="status">Team project · Vue.js, TypeScript, Supabase</span>
+        <span class="status">Team project · React, TypeScript, Supabase</span>
         <h3>CleanGo: Waste Coordination Platform</h3>
         <p>A multi-role web platform that improves last-mile waste management across communities in Kano. It has resident, collector and estate workflows, real-time pickup request tracking, and a citizen dashboard for submitting and monitoring collection requests.</p>
-        <a class="btn primary" href="https://github.com/cwamsoofficial/CleanGo" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        <div class="buttons">
+          <a class="btn primary" href="https://cleango-alpha.vercel.app" target="_blank" rel="noopener noreferrer">View live site</a>
+          <a class="btn" href="https://github.com/cwamsoofficial/CleanGo" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
       </div>
     </article>
     <article class="card project wide">
       <img src="sentrynet.webp" alt="SentryNet dashboard showing open, high, medium and low alert counts above a live alert feed with a radar graphic" width="1344" height="621" loading="lazy">
       <div class="body">
-        <span class="status">Final-year project · Python, Flask, Cowrie, OpenCanary</span>
+        <span class="status">Final-year project · Completed · Python, Flask, Cowrie, OpenCanary</span>
         <h3>SentryNet: Honeypot Threat Detection</h3>
-        <p>A honeypot-based threat-detection platform for small businesses, built on a defense-in-depth approach. Decoy SSH/Telnet and network services capture attacker activity, an alert engine flags brute-force, port-scan and unauthorized-access attempts, and an authenticated Flask dashboard shows live alerts and exportable reports.</p>
+        <p>A honeypot-based threat-detection platform for small businesses, built on a defense-in-depth approach. Decoy SSH/Telnet and network services capture attacker activity, an alert engine flags brute-force, port-scan and unauthorized-access attempts, and an authenticated Flask dashboard shows live alerts and exportable reports. In its automated evaluation, it detected all three attack types and raised no alert on the harmless control traffic.</p>
         <a class="btn primary" href="https://github.com/Rabdool/sentrynet" target="_blank" rel="noopener noreferrer">View on GitHub</a>
       </div>
     </article>
     <article class="card project">
       <img src="tcube.webp" alt="T.Cube sign-up screen with a wood-textured theme and a password strength meter" width="1344" height="621" loading="lazy">
       <div class="body">
-        <span class="status">Personal project · Game</span>
+        <span class="status">Personal project · JavaScript, MongoDB</span>
         <h3>T.Cube: Tic-Tac-Toe Game</h3>
-        <p>A tic-tac-toe game I designed and built myself, with player accounts, a password strength check and a light/dark theme toggle.</p>
-        <a class="btn primary" href="https://t-cube3.vercel.app" target="_blank" rel="noopener noreferrer">Play it live</a>
+        <p>A tic-tac-toe game I designed and built myself. Play online with a room code or Auto Match, share one device, or take on the CPU at five difficulty levels. It has player accounts, a leaderboard, light and dark themes, and an admin panel.</p>
+        <div class="buttons">
+          <a class="btn primary" href="https://t-cube3.vercel.app" target="_blank" rel="noopener noreferrer">Play it live</a>
+          <a class="btn" href="https://github.com/Rabdool/T.cube" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
       </div>
     </article>
     <article class="card project">
@@ -133,7 +141,7 @@
       <div class="body">
         <span class="status">In progress · Hooli Technology</span>
         <h3>Pipersoft: Inventory &amp; Bookkeeping</h3>
-        <p>Offline-first software for tracking inventory, recording sales and keeping books. I am studying the product and codebase before I start engineering work on it.</p>
+        <p>Offline-first software for tracking inventory, recording sales and keeping books. I have added password reset by email, email sign-in and part-invoice reversals, tightened staff and branch permissions, and fixed bugs in invoicing and the end-to-end tests.</p>
       </div>
     </article>
   </div>
@@ -162,6 +170,7 @@
   <div class="section-head"><h2>Let's connect</h2><p>I'm open to junior, graduate, internship, frontend, backend, full-stack and software-development opportunities.</p></div>
   <div class="buttons">
     <a class="btn primary" href="mailto:abdurrahmanabdulkabir06@gmail.com">Email me</a>
+    <a class="btn" href="Abdurrahman_Abdulkabir_CV.pdf" download>Download CV</a>
     <a class="btn" href="https://github.com/Rabdool" target="_blank" rel="noopener noreferrer">GitHub (personal)</a>
     <a class="btn" href="https://github.com/cwamsoofficial" target="_blank" rel="noopener noreferrer">GitHub (CleanGo)</a>
   </div>
